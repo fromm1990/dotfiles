@@ -1,3 +1,5 @@
 [user]
     name = Kasper Fromm Pedersen
     email = kasperfromm@protonmail.com
+[pull]
+	ff = only
